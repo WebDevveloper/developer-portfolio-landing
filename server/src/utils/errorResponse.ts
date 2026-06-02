@@ -1,0 +1,2 @@
+import type { Response } from "express"; import { ZodError } from "zod";
+export function sendError(res: Response, error: unknown, fallbackMessage: string) { if (error instanceof ZodError) return res.status(400).json({ error: error.errors[0]?.message || fallbackMessage }); if (error instanceof Error) return res.status(500).json({ error: error.message || fallbackMessage }); return res.status(500).json({ error: fallbackMessage }); }
