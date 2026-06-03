@@ -106,6 +106,6 @@ export const projectCards = [
   {
     github: "https://github.com/WebDevveloper/developer-portfolio-landing",
     live: "",
-    screenshot: "",
+    screenshot: "/projects/lending.png",
   },
 ];
