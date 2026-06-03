@@ -1,4 +1,3 @@
-import type { Language } from "../types/i18n";
 
 export const translations = {
   ru: {
@@ -265,4 +264,4 @@ export const translations = {
       note: "Frontend · Backend · Fullstack · AI-assisted workflow",
     },
   },
-} satisfies Record<Language, typeof translations.ru>;
+};
